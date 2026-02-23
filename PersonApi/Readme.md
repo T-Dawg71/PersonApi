@@ -1,0 +1,1 @@
+to run this I need to use "dotnet run"
