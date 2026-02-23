@@ -38,3 +38,15 @@
 /Users/stevenseagal/school-projects/PersonApi/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerGen.dll
 /Users/stevenseagal/school-projects/PersonApi/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerUI.dll
 /Users/stevenseagal/school-projects/PersonApi/bin/Debug/net9.0/personData.json
+/Users/stevenseagal/PersonApi/obj/Debug/net9.0/PersonApi.csproj.AssemblyReference.cache
+/Users/stevenseagal/PersonApi/obj/Debug/net9.0/rpswa.dswa.cache.json
+/Users/stevenseagal/PersonApi/obj/Debug/net9.0/PersonApi.GeneratedMSBuildEditorConfig.editorconfig
+/Users/stevenseagal/PersonApi/obj/Debug/net9.0/PersonApi.AssemblyInfoInputs.cache
+/Users/stevenseagal/PersonApi/obj/Debug/net9.0/PersonApi.AssemblyInfo.cs
+/Users/stevenseagal/PersonApi/obj/Debug/net9.0/PersonApi.csproj.CoreCompileInputs.cache
+/Users/stevenseagal/PersonApi/obj/Debug/net9.0/PersonApi.MvcApplicationPartsAssemblyInfo.cs
+/Users/stevenseagal/PersonApi/obj/Debug/net9.0/PersonApi.MvcApplicationPartsAssemblyInfo.cache
+/Users/stevenseagal/PersonApi/obj/Debug/net9.0/PersonApi.sourcelink.json
+/Users/stevenseagal/PersonApi/obj/Debug/net9.0/PersonApi.dll
+/Users/stevenseagal/PersonApi/obj/Debug/net9.0/refint/PersonApi.dll
+/Users/stevenseagal/PersonApi/obj/Debug/net9.0/PersonApi.pdb
